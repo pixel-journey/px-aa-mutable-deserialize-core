@@ -3,6 +3,8 @@
 > **Stack:** layer 1 of 5 — [MUTABLE-STACK.md](https://github.com/pixel-journey/px-contract-examples-vault/blob/main/docs/MUTABLE-STACK.md)  
 > **Sources:** [SOURCES.md](SOURCES.md)
 
+`127` encodes as the single byte `7f`. `128` encodes as `80 01`. An `int8` of `128` is refused. [ONE-TWENTY-SEVEN.md](ONE-TWENTY-SEVEN.md).
+
 **Goal:** Teach the AtomicAssets byte layout for mutable `ATTRIBUTE_MAP` data: field id `varint(index + 4)`, missing keys skipped, empty `uint64[]` is the single byte `0x00`.
 
 **Code under test:** `npm test`. Covered types: `uint32`, `uint64`, `string`, `uint64[]`, `int8`, and `float`. String length 256 and vector length 64 are lab caps, not contract limits.
